@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tosh Qaychi Qog'oz | 3 raund</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game">
+        <!-- 1-qator: natija (katta harflar) -->
+        <div class="result" id="result">BOSHLASH</div>
+
+        <!-- 2-qator: foydalanuvchi vs bot (animatsiya) -->
+        <div class="vs-container">
+            <div class="hand user-hand" id="userHand">
+                <i class="fas fa-hand-back-fist"></i> <!-- tosh -->
+            </div>
+            <div class="vs-text">VS</div>
+            <div class="hand bot-hand" id="botHand">
+                <i class="fas fa-hand-back-fist"></i> <!-- tosh -->
+            </div>
+        </div>
+
+        <!-- 3-qator: tanlov rasmlari -->
+        <div class="choices" id="choices">
+            <div class="choice" data-choice="rock">
+                <i class="fas fa-hand-back-fist"></i>
+            </div>
+            <div class="choice" data-choice="paper">
+                <i class="fas fa-hand"></i>
+            </div>
+            <div class="choice" data-choice="scissors">
+                <i class="fas fa-hand-scissors"></i>
+            </div>
+        </div>
+
+        <!-- 4-qator: restart va raund hisobi -->
+        <div class="footer">
+            <div class="round-info" id="roundInfo">1 / 3 | Siz 0 : 0 Bot</div>
+            <button class="restart-btn" id="restartBtn"><i class="fas fa-rotate-right"></i> Yangi o‘yin</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
